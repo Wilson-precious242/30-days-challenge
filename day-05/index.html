@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 5 - Tables</title>
+</head>
+<body>
+
+<table border="1">
+
+    <caption>My Weekly Class Timetable</caption>
+
+    <thead>
+        <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Monday</th>
+            <th scope="col">Tuesday</th>
+            <th scope="col">Wednesday</th>
+            <th scope="col">Thursday</th>
+            <th scope="col">Friday</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <th scope="row">9:00 - 10:00</th>
+            <td>BCH 407</td>
+            <td>BCH 443</td>
+            <td>BCH 409</td>
+            <td>BCH 403</td>
+            <td>BCH 401</td>
+        </tr>
+
+        <tr>
+            <th scope="row">10:00 - 11:00</th>
+            <td>BCH 405</td>
+            <td>BCH 407</td>
+            <td rowspan="2">BCH 409 (Double Period)</td>
+            <td>BCH 401</td>
+            <td>BCH 443</td>
+        </tr>
+
+        <tr>
+            <th scope="row">11:00 - 12:00</th>
+            <td>BCH 443</td>
+            <td>BCH 405</td>
+            <td>BCH 407</td>
+            <td>BCH 403</td>
+        </tr>
+
+        <tr>
+            <td colspan="6"><strong>BREAK TIME</strong></td>
+        </tr>
+
+        <tr>
+            <th scope="row">1:00 - 2:00</th>
+            <td>BCH 401</td>
+            <td>BCH 409</td>
+            <td>BCH 405</td>
+            <td>BCH 443</td>
+            <td>BCH 407</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="6">400 Level - Applied Biochemistry, ESUT</td>
+        </tr>
+    </tfoot>
+
+</table>
+
+</body>
+</html>
